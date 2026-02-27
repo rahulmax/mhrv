@@ -41,7 +41,7 @@ export default async function BlogPostPage({
   });
 
   return (
-    <section className="bg-light min-h-screen">
+    <main id="main-content" className="bg-light min-h-screen">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-28 pb-20 lg:pt-36 lg:pb-28">
         {/* Back link */}
         <Link
@@ -127,6 +127,6 @@ export default async function BlogPostPage({
           </div>
         )}
       </div>
-    </section>
+    </main>
   );
 }

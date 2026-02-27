@@ -49,7 +49,7 @@ export default function Contact() {
   };
 
   const inputClasses =
-    "w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-white/40 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent transition";
+    "w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-white/40 focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition";
 
   return (
     <SectionWrapper id="contact">
@@ -100,11 +100,11 @@ export default function Contact() {
         <AnimateOnScroll delay={0.2}>
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.5!2d75.489!3d11.748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDQ0JzUyLjgiTiA3NcKwMjknMjAuNCJF!5e0!3m2!1sen!2sin!4v1"
-            className="rounded-2xl border border-white/10 w-full h-full min-h-[400px]"
+            className="rounded-2xl border border-white/10 w-full h-full min-h-[300px] sm:min-h-[400px]"
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="MHRV Enterprises Location"
+            title="MHRV Enterprises location on Google Maps"
           />
         </AnimateOnScroll>
       </div>
@@ -113,28 +113,40 @@ export default function Contact() {
       <div className="max-w-2xl mx-auto mt-16">
         <AnimateOnScroll>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <input
-              type="text"
-              placeholder="Your Name"
-              value={name}
-              onChange={(e) => setName(e.target.value)}
-              className={inputClasses}
-            />
-            <input
-              type="tel"
-              placeholder="Phone Number"
-              value={phone}
-              onChange={(e) => setPhone(e.target.value)}
+            <div>
+              <label htmlFor="contact-name" className="sr-only">Your Name</label>
+              <input
+                id="contact-name"
+                type="text"
+                placeholder="Your Name"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                className={inputClasses}
+              />
+            </div>
+            <div>
+              <label htmlFor="contact-phone" className="sr-only">Phone Number</label>
+              <input
+                id="contact-phone"
+                type="tel"
+                placeholder="Phone Number"
+                value={phone}
+                onChange={(e) => setPhone(e.target.value)}
+                className={inputClasses}
+              />
+            </div>
+          </div>
+          <div className="mt-4">
+            <label htmlFor="contact-message" className="sr-only">Your Message</label>
+            <textarea
+              id="contact-message"
+              placeholder="Your Message"
+              rows={4}
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
               className={inputClasses}
             />
           </div>
-          <textarea
-            placeholder="Your Message"
-            rows={4}
-            value={message}
-            onChange={(e) => setMessage(e.target.value)}
-            className={`${inputClasses} mt-4`}
-          />
           <div className="mt-4">
             <Button onClick={handleSubmit}>Send Enquiry</Button>
           </div>

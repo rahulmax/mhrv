@@ -17,7 +17,7 @@ export default function BlogPage() {
   const posts = getAllPosts();
 
   return (
-    <>
+    <main id="main-content">
       {/* Hero banner */}
       <section className="bg-dark pt-32 pb-16 lg:pt-40 lg:pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -77,6 +77,6 @@ export default function BlogPage() {
           ))}
         </div>
       </SectionWrapper>
-    </>
+    </main>
   );
 }

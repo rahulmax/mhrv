@@ -19,7 +19,7 @@ const subjectOptions = [
 ];
 
 const inputClasses =
-  "w-full border border-gray-200 rounded-xl px-4 py-3 text-dark placeholder:text-gray-400 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent transition bg-white";
+  "w-full border border-gray-200 rounded-xl px-4 py-3 text-dark placeholder:text-gray-400 focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition bg-white";
 
 const labelClasses = "text-sm font-medium text-dark mb-1.5 block";
 
@@ -67,7 +67,7 @@ export default function ContactPage() {
   const mapSrc = `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.5!2d${company.mapCoords.lng}!3d${company.mapCoords.lat}!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDQ0JzUzLjMiTiA3NcKwMjknMjAuNCJF!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin`;
 
   return (
-    <>
+    <main id="main-content">
       {/* Dark hero banner */}
       <section className="bg-dark pt-32 pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -291,6 +291,6 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
-    </>
+    </main>
   );
 }

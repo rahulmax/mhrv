@@ -16,7 +16,7 @@ export default function BlogCard({ title, excerpt, slug, date }: BlogCardProps) 
   });
 
   return (
-    <Link href={`/blog/${slug}`} className="group">
+    <Link href={`/blog/${slug}`} className="group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-2xl">
       <div className="bg-white shadow-sm border border-gray-100 rounded-2xl overflow-hidden">
         <PlaceholderImage aspectRatio="16/9" label={title} />
         <div className="p-6">

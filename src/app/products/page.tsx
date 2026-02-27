@@ -16,7 +16,7 @@ const specialtyProducts = products.filter((p) => p.category === "specialty");
 
 export default function ProductsPage() {
   return (
-    <>
+    <main id="main-content">
       {/* Dark hero banner */}
       <section className="bg-dark pt-32 pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -178,6 +178,6 @@ export default function ProductsPage() {
           </div>
         </div>
       </SectionWrapper>
-    </>
+    </main>
   );
 }

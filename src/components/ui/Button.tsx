@@ -44,7 +44,7 @@ export default function Button({
   ...rest
 }: ButtonProps) {
   const baseClasses =
-    "rounded-xl font-semibold transition-all duration-200 inline-flex items-center gap-2";
+    "rounded-xl font-semibold transition-all duration-200 inline-flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark";
   const classes = `${baseClasses} ${variantStyles[variant]} ${sizeStyles[size]} ${className}`;
 
   return (

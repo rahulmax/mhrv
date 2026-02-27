@@ -35,7 +35,7 @@ export default function HowItWorks() {
         title="Three Steps to Perfect Adhesion"
         dark={false}
       />
-      <div className="grid lg:grid-cols-3 gap-8 mt-12">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
         {steps.map((step, i) => (
           <AnimateOnScroll key={step.number} delay={i * 0.15}>
             <div className="bg-white shadow-sm border border-gray-100 rounded-2xl p-8 text-center">

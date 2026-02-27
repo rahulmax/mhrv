@@ -15,6 +15,8 @@ export default function PlaceholderImage({
 }: PlaceholderImageProps) {
   return (
     <div
+      role="img"
+      aria-label={`Placeholder image for ${label}`}
       className={`bg-gradient-to-br from-accent/20 to-accent-green/20 rounded-xl flex flex-col items-center justify-center ${className}`}
       style={{ aspectRatio }}
     >

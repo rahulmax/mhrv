@@ -51,7 +51,7 @@ export default async function ProductDetailPage({
   const whatsappUrl = `https://wa.me/${company.whatsapp}?text=${whatsappMessage}`;
 
   return (
-    <div className="bg-light min-h-screen">
+    <main id="main-content" className="bg-light min-h-screen">
       {/* Back link */}
       <div className="max-w-6xl mx-auto px-4 pt-28 pb-4">
         <Link
@@ -201,6 +201,6 @@ export default async function ProductDetailPage({
           ))}
         </div>
       </section>
-    </div>
+    </main>
   );
 }

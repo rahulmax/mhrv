@@ -41,6 +41,7 @@ export default function Navbar() {
   return (
     <>
       <nav
+        aria-label="Main navigation"
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           scrolled
             ? "bg-dark/80 backdrop-blur-xl border-b border-white/10"
@@ -63,7 +64,7 @@ export default function Navbar() {
                 <a
                   key={link.href}
                   href={link.href}
-                  className="text-sm font-medium text-muted hover:text-white transition"
+                  className="text-sm font-medium text-muted hover:text-white transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md focus-visible:ring-offset-2 focus-visible:ring-offset-dark"
                 >
                   {link.label}
                 </a>
@@ -76,7 +77,7 @@ export default function Navbar() {
                 href="https://wa.me/919446262229"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hidden lg:inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110"
+                className="hidden lg:inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark"
               >
                 <Phone size={16} />
                 WhatsApp Us
@@ -85,8 +86,8 @@ export default function Navbar() {
               {/* Hamburger — mobile */}
               <button
                 onClick={() => setMobileOpen(true)}
-                className="lg:hidden p-2 text-white"
-                aria-label="Open menu"
+                className="lg:hidden p-2 text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md"
+                aria-label="Open navigation menu"
               >
                 <Menu size={24} />
               </button>
@@ -113,8 +114,8 @@ export default function Navbar() {
               </span>
               <button
                 onClick={() => setMobileOpen(false)}
-                className="p-2 text-white"
-                aria-label="Close menu"
+                className="p-2 text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md"
+                aria-label="Close navigation menu"
               >
                 <X size={24} />
               </button>

@@ -1,0 +1,9 @@
+{
+  "name": "InstaPhos - Instant Phosphating",
+  "short_name": "InstaPhos",
+  "description": "India's leading 3-in-1 phosphating solution for powder coating",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0F19",
+  "theme_color": "#0066FF"
+}

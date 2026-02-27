@@ -13,7 +13,7 @@ import BlogPreview from "@/components/sections/BlogPreview";
 
 export default function Home() {
   return (
-    <main>
+    <main id="main-content">
       <Hero />
       <ProblemSolution />
       <Products />

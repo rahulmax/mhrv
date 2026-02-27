@@ -14,7 +14,7 @@ export default function Testimonials() {
         title="What Our Clients Say"
         dark={false}
       />
-      <div className="grid lg:grid-cols-3 gap-8 mt-12">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
         {testimonials.map((t, i) => (
           <AnimateOnScroll key={t.name} delay={i * 0.15}>
             <div className="bg-white shadow-sm border border-gray-100 rounded-2xl p-6 h-full flex flex-col">

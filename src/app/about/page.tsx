@@ -20,7 +20,7 @@ const stats = [
 
 export default function AboutPage() {
   return (
-    <>
+    <main id="main-content">
       {/* Dark hero banner */}
       <section className="bg-dark pt-32 pb-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -156,6 +156,6 @@ export default function AboutPage() {
           </div>
         </div>
       </SectionWrapper>
-    </>
+    </main>
   );
 }

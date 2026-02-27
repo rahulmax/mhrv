@@ -22,9 +22,9 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen overflow-hidden bg-dark">
       {/* Background blurred circles */}
-      <div className="absolute top-1/4 -left-48 w-96 h-96 bg-accent/20 rounded-full blur-3xl animate-pulse" />
-      <div className="absolute bottom-1/4 -right-48 w-96 h-96 bg-accent-green/20 rounded-full blur-3xl animate-pulse" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-accent/10 rounded-full blur-3xl animate-pulse" />
+      <div aria-hidden="true" className="absolute top-1/4 -left-48 w-96 h-96 bg-accent/20 rounded-full blur-3xl animate-pulse" />
+      <div aria-hidden="true" className="absolute bottom-1/4 -right-48 w-96 h-96 bg-accent-green/20 rounded-full blur-3xl animate-pulse" />
+      <div aria-hidden="true" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-accent/10 rounded-full blur-3xl animate-pulse" />
 
       {/* Content */}
       <motion.div
@@ -42,7 +42,7 @@ export default function Hero() {
 
         <motion.h1
           variants={item}
-          className="text-5xl md:text-7xl lg:text-8xl font-extrabold mt-6"
+          className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-extrabold mt-6"
         >
           <span className="text-white">Instant </span>
           <span className="bg-gradient-to-r from-accent to-accent-green bg-clip-text text-transparent">
@@ -77,12 +77,12 @@ export default function Hero() {
       </motion.div>
 
       {/* Stats bar */}
-      <div className="absolute bottom-0 w-full bg-white/5 backdrop-blur border-t border-white/10 py-6 z-10">
-        <div className="flex justify-center gap-8 md:gap-16 flex-wrap px-4">
+      <div className="absolute bottom-0 w-full bg-white/5 backdrop-blur border-t border-white/10 py-4 sm:py-6 z-10">
+        <div className="flex justify-center gap-6 sm:gap-8 md:gap-16 flex-wrap px-4">
           {company.stats.map((stat) => (
             <div key={stat.label} className="text-center">
-              <div className="text-3xl font-bold text-white">{stat.value}</div>
-              <div className="text-sm text-muted">{stat.label}</div>
+              <div className="text-2xl sm:text-3xl font-bold text-white">{stat.value}</div>
+              <div className="text-xs sm:text-sm text-muted">{stat.label}</div>
             </div>
           ))}
         </div>
