@@ -44,7 +44,7 @@ export default function Navbar() {
         aria-label="Main navigation"
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           scrolled
-            ? "bg-dark/80 backdrop-blur-xl border-b border-white/10"
+            ? "bg-[#111111]/95 backdrop-blur-sm border-b border-[#2A2A2A]"
             : "bg-transparent"
         }`}
       >
@@ -52,7 +52,7 @@ export default function Navbar() {
           <div className="flex items-center justify-between h-16 lg:h-20">
             {/* Logo */}
             <Link href="/" className="flex-shrink-0">
-              <span className="text-xl font-bold tracking-tight">
+              <span className="text-xl font-black tracking-tight">
                 <span className="text-white">INSTA</span>
                 <span className="text-accent">PHOS</span>
               </span>
@@ -77,7 +77,7 @@ export default function Navbar() {
                 href="https://wa.me/919446262229"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hidden lg:inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark"
+                className="hidden lg:inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-bold text-[#111111] transition hover:bg-accent-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark"
               >
                 <Phone size={16} />
                 WhatsApp Us
@@ -104,11 +104,11 @@ export default function Navbar() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-[60] bg-dark/95 backdrop-blur-xl flex flex-col"
+            className="fixed inset-0 z-[60] bg-[#111111] flex flex-col"
           >
             {/* Header with close button */}
             <div className="flex items-center justify-between px-4 sm:px-6 h-16">
-              <span className="text-xl font-bold tracking-tight">
+              <span className="text-xl font-black tracking-tight">
                 <span className="text-white">INSTA</span>
                 <span className="text-accent">PHOS</span>
               </span>
@@ -153,7 +153,7 @@ export default function Navbar() {
                   duration: 0.3,
                   delay: 0.15 + navLinks.length * 0.05,
                 }}
-                className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-base font-semibold text-white transition hover:brightness-110 mt-4"
+                className="inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-base font-bold text-[#111111] transition hover:bg-accent-light mt-4"
               >
                 <Phone size={18} />
                 WhatsApp Us

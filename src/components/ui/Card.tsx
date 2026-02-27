@@ -3,6 +3,7 @@ interface CardProps {
   className?: string;
   hover?: boolean;
   light?: boolean;
+  accentBorder?: boolean;
 }
 
 export default function Card({
@@ -10,21 +11,21 @@ export default function Card({
   className = "",
   hover = true,
   light = false,
+  accentBorder = false,
 }: CardProps) {
   const base = light
-    ? "bg-dark/5 border-dark/10"
-    : "bg-white/5 backdrop-blur-sm border-white/10";
+    ? "bg-white border-gray-200"
+    : "bg-[#1A1A1A] border-[#2A2A2A]";
 
-  const hoverStyles =
-    hover && !light
-      ? "hover:bg-white/10 hover:border-white/20 transition-all duration-300"
-      : hover && light
-        ? "hover:bg-dark/10 hover:border-dark/20 transition-all duration-300"
-        : "";
+  const hoverStyles = hover
+    ? "hover:border-accent/50 transition-colors duration-300"
+    : "";
+
+  const accentLeft = accentBorder ? "border-l-4 border-l-accent" : "";
 
   return (
     <div
-      className={`border rounded-2xl p-6 ${base} ${hoverStyles} ${className}`}
+      className={`border rounded-lg p-6 ${base} ${hoverStyles} ${accentLeft} ${className}`}
     >
       {children}
     </div>

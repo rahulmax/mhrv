@@ -49,7 +49,7 @@ export default function Contact() {
   };
 
   const inputClasses =
-    "w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-white/40 focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition";
+    "w-full bg-[#1A1A1A] border border-[#2A2A2A] rounded-lg px-4 py-3 text-white placeholder:text-white/40 focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition";
 
   return (
     <SectionWrapper id="contact">
@@ -62,9 +62,9 @@ export default function Contact() {
         <div className="space-y-4">
           {contactItems.map((item, i) => (
             <AnimateOnScroll key={item.label} delay={i * 0.1}>
-              <Card hover>
+              <Card hover accentBorder>
                 <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center shrink-0">
                     <item.icon className="w-5 h-5 text-accent" />
                   </div>
                   <div>
@@ -100,7 +100,7 @@ export default function Contact() {
         <AnimateOnScroll delay={0.2}>
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.5!2d75.489!3d11.748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDQ0JzUyLjgiTiA3NcKwMjknMjAuNCJF!5e0!3m2!1sen!2sin!4v1"
-            className="rounded-2xl border border-white/10 w-full h-full min-h-[300px] sm:min-h-[400px]"
+            className="rounded-lg border border-[#2A2A2A] w-full h-full min-h-[300px] sm:min-h-[400px]"
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"

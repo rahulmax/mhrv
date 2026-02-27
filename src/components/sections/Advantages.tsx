@@ -68,11 +68,11 @@ export default function Advantages() {
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
         {advantages.map((adv, i) => (
           <AnimateOnScroll key={adv.title} delay={i * 0.1}>
-            <div className="bg-white shadow-sm border border-gray-100 rounded-2xl p-6">
-              <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
+            <div className="bg-white border border-gray-200 rounded-lg p-6">
+              <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center">
                 <adv.icon className="w-6 h-6 text-accent" />
               </div>
-              <h3 className="font-semibold text-dark mt-4">{adv.title}</h3>
+              <h3 className="font-semibold text-[#111111] mt-4">{adv.title}</h3>
               <p className="text-sm text-muted-dark mt-2">{adv.description}</p>
             </div>
           </AnimateOnScroll>

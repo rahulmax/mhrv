@@ -17,7 +17,7 @@ export default function PlaceholderImage({
     <div
       role="img"
       aria-label={`Placeholder image for ${label}`}
-      className={`bg-gradient-to-br from-accent/20 to-accent-green/20 rounded-xl flex flex-col items-center justify-center ${className}`}
+      className={`bg-gradient-to-br from-accent/20 to-accent/5 rounded-lg flex flex-col items-center justify-center ${className}`}
       style={{ aspectRatio }}
     >
       {icon || <Camera size={32} className="text-white/40" />}

@@ -19,9 +19,9 @@ export default function BlogPage() {
   return (
     <main id="main-content">
       {/* Hero banner */}
-      <section className="bg-dark pt-32 pb-16 lg:pt-40 lg:pb-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <span className="inline-block text-xs font-semibold uppercase tracking-widest text-white gradient-accent rounded-full px-4 py-1.5 mb-4">
+      <section className="bg-dark bg-grain pt-32 pb-16 lg:pt-40 lg:pb-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-[1]">
+          <span className="inline-block text-xs font-bold uppercase tracking-[0.2em] text-accent bg-accent/10 border border-accent/30 rounded-sm px-4 py-1.5 mb-4">
             Resources
           </span>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white">
@@ -43,7 +43,7 @@ export default function BlogPage() {
                 <PlaceholderImage
                   label={post.title}
                   aspectRatio="16/9"
-                  className="mb-5 -mx-6 -mt-6 rounded-t-2xl rounded-b-none"
+                  className="mb-5 -mx-6 -mt-6 rounded-t-lg rounded-b-none"
                 />
 
                 <div className="flex items-center gap-3 text-xs text-muted-dark mb-3">
@@ -61,7 +61,7 @@ export default function BlogPage() {
                   </span>
                 </div>
 
-                <h2 className="text-lg font-semibold text-dark group-hover:text-accent transition-colors leading-snug mb-2">
+                <h2 className="text-lg font-semibold text-[#111111] group-hover:text-accent transition-colors leading-snug mb-2">
                   {post.title}
                 </h2>
 
@@ -69,7 +69,7 @@ export default function BlogPage() {
                   {post.excerpt}
                 </p>
 
-                <span className="text-sm font-semibold text-accent group-hover:text-accent-green transition-colors">
+                <span className="text-sm font-semibold text-accent group-hover:text-accent-light transition-colors">
                   Read More &rarr;
                 </span>
               </Card>

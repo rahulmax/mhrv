@@ -19,9 +19,9 @@ const subjectOptions = [
 ];
 
 const inputClasses =
-  "w-full border border-gray-200 rounded-xl px-4 py-3 text-dark placeholder:text-gray-400 focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition bg-white";
+  "w-full border border-gray-200 rounded-lg px-4 py-3 text-[#111111] placeholder:text-gray-400 focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition bg-white";
 
-const labelClasses = "text-sm font-medium text-dark mb-1.5 block";
+const labelClasses = "text-sm font-medium text-[#111111] mb-1.5 block";
 
 export default function ContactPage() {
   const [form, setForm] = useState({
@@ -69,8 +69,8 @@ export default function ContactPage() {
   return (
     <main id="main-content">
       {/* Dark hero banner */}
-      <section className="bg-dark pt-32 pb-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="bg-dark bg-grain pt-32 pb-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-[1]">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white">
             Get In Touch
           </h1>
@@ -87,7 +87,7 @@ export default function ContactPage() {
             {/* Left: Contact Form */}
             <AnimateOnScroll>
               <div>
-                <h2 className="text-2xl font-bold text-dark mb-8">
+                <h2 className="text-2xl font-bold text-[#111111] mb-8">
                   Send Us a Message
                 </h2>
                 <form onSubmit={handleSubmit} className="space-y-5">
@@ -205,19 +205,19 @@ export default function ContactPage() {
             {/* Right: Contact Info + Map */}
             <AnimateOnScroll delay={0.15}>
               <div>
-                <h2 className="text-2xl font-bold text-dark mb-8">
+                <h2 className="text-2xl font-bold text-[#111111] mb-8">
                   Contact Information
                 </h2>
 
                 <div className="space-y-6">
                   {/* Address */}
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0">
+                    <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0">
                       <MapPin size={20} className="text-accent" />
                     </div>
                     <div>
                       <p className="text-sm text-muted-dark">Address</p>
-                      <p className="font-medium text-dark">
+                      <p className="font-medium text-[#111111]">
                         {company.address.full}
                       </p>
                     </div>
@@ -225,14 +225,14 @@ export default function ContactPage() {
 
                   {/* Phone */}
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0">
+                    <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0">
                       <Phone size={20} className="text-accent" />
                     </div>
                     <div>
                       <p className="text-sm text-muted-dark">Phone</p>
                       <a
                         href={`tel:${company.phone.replace(/\s/g, "")}`}
-                        className="font-medium text-dark hover:text-accent transition"
+                        className="font-medium text-[#111111] hover:text-accent transition"
                       >
                         {company.phone}
                       </a>
@@ -241,7 +241,7 @@ export default function ContactPage() {
 
                   {/* WhatsApp */}
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0">
+                    <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0">
                       <MessageCircle size={20} className="text-accent" />
                     </div>
                     <div>
@@ -250,7 +250,7 @@ export default function ContactPage() {
                         href={`https://wa.me/${company.whatsapp}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-medium text-dark hover:text-accent transition"
+                        className="font-medium text-[#111111] hover:text-accent transition"
                       >
                         +91 {company.mobile}
                       </a>
@@ -259,14 +259,14 @@ export default function ContactPage() {
 
                   {/* Email */}
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0">
+                    <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0">
                       <Mail size={20} className="text-accent" />
                     </div>
                     <div>
                       <p className="text-sm text-muted-dark">Email</p>
                       <a
                         href={`mailto:${company.email}`}
-                        className="font-medium text-dark hover:text-accent transition"
+                        className="font-medium text-[#111111] hover:text-accent transition"
                       >
                         {company.email}
                       </a>
@@ -275,7 +275,7 @@ export default function ContactPage() {
                 </div>
 
                 {/* Google Maps embed */}
-                <div className="mt-8 rounded-2xl border border-gray-200 overflow-hidden">
+                <div className="mt-8 rounded-lg border border-gray-200 overflow-hidden">
                   <iframe
                     src={mapSrc}
                     width="100%"

@@ -30,12 +30,12 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#060912]">
+    <footer className="bg-[#0A0A0A] border-t-4 border-accent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
         {/* Top section — logo + tagline */}
         <div className="mb-12 lg:mb-16">
           <Link href="/" className="inline-block">
-            <span className="text-2xl font-bold tracking-tight">
+            <span className="text-2xl font-black tracking-tight">
               <span className="text-white">INSTA</span>
               <span className="text-accent">PHOS</span>
             </span>
@@ -49,7 +49,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
           {/* Quick Links */}
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-white mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-accent mb-4">
               Quick Links
             </h3>
             <ul className="space-y-3">
@@ -68,7 +68,7 @@ export default function Footer() {
 
           {/* Products */}
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-white mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-accent mb-4">
               Products
             </h3>
             <ul className="space-y-3">
@@ -85,7 +85,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#products"
-                  className="text-sm text-accent hover:text-accent-green transition font-medium"
+                  className="text-sm text-accent hover:text-accent-light transition font-medium"
                 >
                   View All Products
                 </a>
@@ -95,7 +95,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-white mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-accent mb-4">
               Contact
             </h3>
             <ul className="space-y-3">
@@ -137,7 +137,7 @@ export default function Footer() {
 
           {/* Connect */}
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-white mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-accent mb-4">
               Connect
             </h3>
             <div className="flex items-center gap-3">
@@ -146,7 +146,7 @@ export default function Footer() {
                   key={social.label}
                   href={social.href}
                   aria-label={social.label}
-                  className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-muted hover:text-white hover:bg-white/10 hover:border-white/20 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-[#060912]"
+                  className="w-10 h-10 rounded-lg bg-[#1A1A1A] border border-[#2A2A2A] flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]"
                 >
                   <social.icon size={18} />
                 </a>
@@ -159,7 +159,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mt-16 pt-8 border-t border-[#2A2A2A] flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-dark">
             Manufactured by{" "}
             <span className="text-muted">{company.manufacturer}</span>

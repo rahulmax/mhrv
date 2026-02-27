@@ -22,8 +22,8 @@ export default function AboutPage() {
   return (
     <main id="main-content">
       {/* Dark hero banner */}
-      <section className="bg-dark pt-32 pb-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="bg-dark bg-grain pt-32 pb-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-[1]">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white">
             About MHRV Enterprises
           </h1>
@@ -39,7 +39,7 @@ export default function AboutPage() {
           {/* Left: Image */}
           <AnimateOnScroll>
             <div
-              className="bg-gradient-to-br from-accent/10 to-accent-green/10 rounded-2xl flex flex-col items-center justify-center"
+              className="bg-gradient-to-br from-accent/10 to-accent/5 rounded-lg flex flex-col items-center justify-center"
               style={{ aspectRatio: "4/3" }}
             >
               <span className="text-sm text-muted-dark">
@@ -51,7 +51,7 @@ export default function AboutPage() {
           {/* Right: Story */}
           <AnimateOnScroll delay={0.15}>
             <div>
-              <h2 className="text-3xl font-bold text-dark">Our Story</h2>
+              <h2 className="text-3xl font-bold text-[#111111]">Our Story</h2>
               <div className="mt-6 space-y-4 text-muted-dark leading-relaxed">
                 <p>
                   MHRV Enterprises was founded with a singular vision: to make
@@ -92,8 +92,8 @@ export default function AboutPage() {
           <AnimateOnScroll>
             <Card hover>
               <div className="flex flex-col items-start gap-4">
-                <div className="w-12 h-12 rounded-xl gradient-accent flex items-center justify-center">
-                  <Target size={24} className="text-white" />
+                <div className="w-12 h-12 rounded-lg bg-accent flex items-center justify-center">
+                  <Target size={24} className="text-[#111111]" />
                 </div>
                 <h3 className="text-xl font-bold text-white">Our Mission</h3>
                 <p className="text-muted leading-relaxed">
@@ -107,8 +107,8 @@ export default function AboutPage() {
           <AnimateOnScroll delay={0.15}>
             <Card hover>
               <div className="flex flex-col items-start gap-4">
-                <div className="w-12 h-12 rounded-xl gradient-accent flex items-center justify-center">
-                  <Eye size={24} className="text-white" />
+                <div className="w-12 h-12 rounded-lg bg-accent flex items-center justify-center">
+                  <Eye size={24} className="text-[#111111]" />
                 </div>
                 <h3 className="text-xl font-bold text-white">Our Vision</h3>
                 <p className="text-muted leading-relaxed">

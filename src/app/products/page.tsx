@@ -18,8 +18,8 @@ export default function ProductsPage() {
   return (
     <main id="main-content">
       {/* Dark hero banner */}
-      <section className="bg-dark pt-32 pb-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="bg-dark bg-grain pt-32 pb-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-[1]">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white">
             Our Products
           </h1>
@@ -42,14 +42,14 @@ export default function ProductsPage() {
             {heroProducts.map((product, i) => (
               <AnimateOnScroll key={product.slug} delay={i * 0.1}>
                 <Link href={`/products/${product.slug}`} className="block h-full">
-                  <div className="bg-white border border-gray-200 rounded-2xl p-6 hover:border-accent/30 hover:shadow-lg transition-all duration-300 h-full">
+                  <div className="bg-white border border-gray-200 rounded-lg p-6 hover:border-accent/30 transition-all duration-300 h-full">
                     <div
-                      className="rounded-xl flex flex-col items-center justify-center bg-gradient-to-br from-accent/10 to-accent-green/10"
+                      className="rounded-lg flex flex-col items-center justify-center bg-gradient-to-br from-accent/10 to-accent/5"
                       style={{ aspectRatio: "4/3" }}
                     >
                       <span className="text-sm text-muted-dark">{product.name}</span>
                     </div>
-                    <h3 className="font-semibold text-dark mt-4 text-lg">
+                    <h3 className="font-semibold text-[#111111] mt-4 text-lg">
                       {product.name}
                     </h3>
                     <p className="text-sm text-muted-dark mt-1">{product.tagline}</p>
@@ -57,7 +57,7 @@ export default function ProductsPage() {
                       {product.methods.map((method) => (
                         <span
                           key={method}
-                          className="text-xs px-2.5 py-1 rounded-full font-medium border border-accent/30 text-accent bg-accent/10"
+                          className="text-xs px-2.5 py-1 rounded font-semibold uppercase tracking-wide border border-accent/40 text-accent bg-accent/10"
                         >
                           {method}
                         </span>
@@ -67,7 +67,7 @@ export default function ProductsPage() {
                       {product.metals.map((metal) => (
                         <span
                           key={metal}
-                          className="text-xs px-2.5 py-1 rounded-full font-medium bg-gray-100 text-muted-dark"
+                          className="text-xs px-2.5 py-1 rounded font-semibold uppercase tracking-wide bg-gray-100 text-muted-dark"
                         >
                           {metal}
                         </span>
@@ -91,14 +91,14 @@ export default function ProductsPage() {
             {ecoProducts.map((product, i) => (
               <AnimateOnScroll key={product.slug} delay={i * 0.1}>
                 <Link href={`/products/${product.slug}`} className="block h-full">
-                  <div className="bg-white border border-gray-200 rounded-2xl p-6 hover:border-accent/30 hover:shadow-lg transition-all duration-300 h-full">
+                  <div className="bg-white border border-gray-200 rounded-lg p-6 hover:border-accent/30 transition-all duration-300 h-full">
                     <div
-                      className="rounded-xl flex flex-col items-center justify-center bg-gradient-to-br from-accent/10 to-accent-green/10"
+                      className="rounded-lg flex flex-col items-center justify-center bg-gradient-to-br from-accent/10 to-accent/5"
                       style={{ aspectRatio: "4/3" }}
                     >
                       <span className="text-sm text-muted-dark">{product.name}</span>
                     </div>
-                    <h3 className="font-semibold text-dark mt-4 text-lg">
+                    <h3 className="font-semibold text-[#111111] mt-4 text-lg">
                       {product.name}
                     </h3>
                     <p className="text-sm text-muted-dark mt-1">{product.tagline}</p>
@@ -106,7 +106,7 @@ export default function ProductsPage() {
                       {product.methods.map((method) => (
                         <span
                           key={method}
-                          className="text-xs px-2.5 py-1 rounded-full font-medium border border-accent/30 text-accent bg-accent/10"
+                          className="text-xs px-2.5 py-1 rounded font-semibold uppercase tracking-wide border border-accent/40 text-accent bg-accent/10"
                         >
                           {method}
                         </span>
@@ -116,7 +116,7 @@ export default function ProductsPage() {
                       {product.metals.map((metal) => (
                         <span
                           key={metal}
-                          className="text-xs px-2.5 py-1 rounded-full font-medium bg-gray-100 text-muted-dark"
+                          className="text-xs px-2.5 py-1 rounded font-semibold uppercase tracking-wide bg-gray-100 text-muted-dark"
                         >
                           {metal}
                         </span>
@@ -140,14 +140,14 @@ export default function ProductsPage() {
             {specialtyProducts.map((product, i) => (
               <AnimateOnScroll key={product.slug} delay={i * 0.1}>
                 <Link href={`/products/${product.slug}`} className="block h-full">
-                  <div className="bg-white border border-gray-200 rounded-2xl p-6 hover:border-accent/30 hover:shadow-lg transition-all duration-300 h-full">
+                  <div className="bg-white border border-gray-200 rounded-lg p-6 hover:border-accent/30 transition-all duration-300 h-full">
                     <div
-                      className="rounded-xl flex flex-col items-center justify-center bg-gradient-to-br from-accent/10 to-accent-green/10"
+                      className="rounded-lg flex flex-col items-center justify-center bg-gradient-to-br from-accent/10 to-accent/5"
                       style={{ aspectRatio: "4/3" }}
                     >
                       <span className="text-sm text-muted-dark">{product.name}</span>
                     </div>
-                    <h3 className="font-semibold text-dark mt-4 text-lg">
+                    <h3 className="font-semibold text-[#111111] mt-4 text-lg">
                       {product.name}
                     </h3>
                     <p className="text-sm text-muted-dark mt-1">{product.tagline}</p>
@@ -155,7 +155,7 @@ export default function ProductsPage() {
                       {product.methods.map((method) => (
                         <span
                           key={method}
-                          className="text-xs px-2.5 py-1 rounded-full font-medium border border-accent/30 text-accent bg-accent/10"
+                          className="text-xs px-2.5 py-1 rounded font-semibold uppercase tracking-wide border border-accent/40 text-accent bg-accent/10"
                         >
                           {method}
                         </span>
@@ -165,7 +165,7 @@ export default function ProductsPage() {
                       {product.metals.map((metal) => (
                         <span
                           key={metal}
-                          className="text-xs px-2.5 py-1 rounded-full font-medium bg-gray-100 text-muted-dark"
+                          className="text-xs px-2.5 py-1 rounded font-semibold uppercase tracking-wide bg-gray-100 text-muted-dark"
                         >
                           {metal}
                         </span>

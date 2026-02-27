@@ -20,11 +20,22 @@ const item = {
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen overflow-hidden bg-dark">
-      {/* Background blurred circles */}
-      <div aria-hidden="true" className="absolute top-1/4 -left-48 w-96 h-96 bg-accent/20 rounded-full blur-3xl animate-pulse" />
-      <div aria-hidden="true" className="absolute bottom-1/4 -right-48 w-96 h-96 bg-accent-green/20 rounded-full blur-3xl animate-pulse" />
-      <div aria-hidden="true" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-accent/10 rounded-full blur-3xl animate-pulse" />
+    <section className="relative min-h-screen overflow-hidden bg-dark bg-grain">
+      {/* Subtle diagonal line pattern */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0"
+        style={{
+          backgroundImage: "repeating-linear-gradient(135deg, transparent, transparent 50px, rgba(212,160,23,0.02) 50px, rgba(212,160,23,0.02) 51px)",
+        }}
+      />
+
+      {/* Strong diagonal accent line */}
+      <div
+        aria-hidden="true"
+        className="absolute top-0 right-0 w-[200%] h-[2px] bg-accent/20 origin-top-right"
+        style={{ transform: "rotate(-25deg)", top: "30%" }}
+      />
 
       {/* Content */}
       <motion.div
@@ -35,7 +46,7 @@ export default function Hero() {
       >
         <motion.span
           variants={item}
-          className="text-xs uppercase tracking-widest bg-accent/10 border border-accent/20 rounded-full px-4 py-1.5 text-accent"
+          className="text-xs uppercase tracking-[0.2em] font-bold bg-accent/10 border border-accent/30 rounded-sm px-4 py-1.5 text-accent"
         >
           Revolutionary Metal Pretreatment
         </motion.span>
@@ -45,7 +56,7 @@ export default function Hero() {
           className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-extrabold mt-6"
         >
           <span className="text-white">Instant </span>
-          <span className="bg-gradient-to-r from-accent to-accent-green bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-accent-light to-accent bg-clip-text text-transparent">
             Phosphating.
           </span>
           <br />
@@ -77,7 +88,7 @@ export default function Hero() {
       </motion.div>
 
       {/* Stats bar */}
-      <div className="absolute bottom-0 w-full bg-white/5 backdrop-blur border-t border-white/10 py-4 sm:py-6 z-10">
+      <div className="absolute bottom-0 w-full bg-[#1A1A1A] border-t border-[#2A2A2A] py-4 sm:py-6 z-10">
         <div className="flex justify-center gap-6 sm:gap-8 md:gap-16 flex-wrap px-4">
           {company.stats.map((stat) => (
             <div key={stat.label} className="text-center">

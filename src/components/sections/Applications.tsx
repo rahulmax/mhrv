@@ -72,8 +72,8 @@ export default function Applications() {
                 aspectRatio="16/9"
                 label={app.title}
               />
-              <div className="absolute top-3 right-3 w-10 h-10 bg-accent/80 rounded-xl flex items-center justify-center">
-                <app.icon className="w-5 h-5 text-white" />
+              <div className="absolute top-3 right-3 w-10 h-10 bg-accent rounded-lg flex items-center justify-center">
+                <app.icon className="w-5 h-5 text-[#111111]" />
               </div>
               <h3 className="font-semibold text-white mt-4">{app.title}</h3>
               <p className="text-sm text-muted mt-1">{app.description}</p>
