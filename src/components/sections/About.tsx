@@ -3,6 +3,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import AnimateOnScroll from "@/components/ui/AnimateOnScroll";
 import PlaceholderImage from "@/components/ui/PlaceholderImage";
 import Button from "@/components/ui/Button";
+import { aboutImages } from "@/data/images";
 
 export default function About() {
   return (
@@ -16,6 +17,7 @@ export default function About() {
           <PlaceholderImage
             aspectRatio="4/3"
             label="MHRV Enterprises Manufacturing Facility"
+            src={aboutImages.facility}
           />
         </AnimateOnScroll>
         <AnimateOnScroll delay={0.2}>

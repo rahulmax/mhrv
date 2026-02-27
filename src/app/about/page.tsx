@@ -4,6 +4,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import Card from "@/components/ui/Card";
 import AnimateOnScroll from "@/components/ui/AnimateOnScroll";
 import Button from "@/components/ui/Button";
+import { aboutImages } from "@/data/images";
 
 export const metadata = {
   title: "About Us",
@@ -39,12 +40,14 @@ export default function AboutPage() {
           {/* Left: Image */}
           <AnimateOnScroll>
             <div
-              className="bg-gradient-to-br from-green/20 to-green/5 rounded-lg flex flex-col items-center justify-center"
+              className="rounded-lg overflow-hidden"
               style={{ aspectRatio: "4/3" }}
             >
-              <span className="text-sm text-dark/30">
-                MHRV Enterprises Facility
-              </span>
+              <img
+                src={aboutImages.facility}
+                alt="MHRV Enterprises Facility"
+                className="w-full h-full object-cover"
+              />
             </div>
           </AnimateOnScroll>
 

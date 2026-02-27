@@ -37,7 +37,7 @@ export default function Hero() {
 
         <motion.h1
           variants={item}
-          className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-extrabold mt-6"
+          className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-extrabold mt-6 tracking-tight"
         >
           <span className="text-dark">Instant </span>
           <span className="text-accent">

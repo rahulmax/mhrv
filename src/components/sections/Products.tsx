@@ -6,6 +6,7 @@ import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
 import ProductCard from "@/components/ProductCard";
 import { products } from "@/data/products";
+import { productImages } from "@/data/images";
 
 export default function Products() {
   const heroProduct = products.find((p) => p.isHero);
@@ -22,6 +23,7 @@ export default function Products() {
             <PlaceholderImage
               aspectRatio="4/3"
               label={heroProduct.name}
+              src={productImages[heroProduct.slug]}
             />
             <div className="flex flex-col justify-center">
               <h3 className="text-3xl font-bold text-dark">
@@ -60,7 +62,7 @@ export default function Products() {
       {/* Product grid */}
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-16">
         {otherProducts.map((product, i) => (
-          <AnimateOnScroll key={product.slug} delay={i * 0.1}>
+          <AnimateOnScroll key={product.slug} delay={i * 0.1} className="h-full">
             <ProductCard product={product} />
           </AnimateOnScroll>
         ))}

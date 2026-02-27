@@ -5,6 +5,7 @@ interface PlaceholderImageProps {
   aspectRatio?: string;
   className?: string;
   icon?: React.ReactNode;
+  src?: string;
 }
 
 export default function PlaceholderImage({
@@ -12,7 +13,24 @@ export default function PlaceholderImage({
   aspectRatio = "16/9",
   className = "",
   icon,
+  src,
 }: PlaceholderImageProps) {
+  if (src) {
+    return (
+      <div
+        className={`rounded-lg overflow-hidden ${className}`}
+        style={{ aspectRatio }}
+      >
+        <img
+          src={src}
+          alt={label}
+          className="w-full h-full object-cover"
+          loading="lazy"
+        />
+      </div>
+    );
+  }
+
   return (
     <div
       role="img"

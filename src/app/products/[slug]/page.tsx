@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { products } from "@/data/products";
 import { company } from "@/data/company";
+import { productImages } from "@/data/images";
 import Button from "@/components/ui/Button";
 import AnimateOnScroll from "@/components/ui/AnimateOnScroll";
 import { ArrowLeft, MessageCircle } from "lucide-react";
@@ -69,10 +70,14 @@ export default async function ProductDetailPage({
           {/* Left: Product image */}
           <AnimateOnScroll>
             <div
-              className="bg-gradient-to-br from-green/20 to-green/5 rounded-lg flex flex-col items-center justify-center"
+              className="rounded-lg overflow-hidden"
               style={{ aspectRatio: "4/3" }}
             >
-              <span className="text-sm text-dark/30">{product.name}</span>
+              <img
+                src={productImages[product.slug]}
+                alt={product.name}
+                className="w-full h-full object-cover"
+              />
             </div>
           </AnimateOnScroll>
 
@@ -182,12 +187,15 @@ export default async function ProductDetailPage({
               >
                 <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full">
                   <div
-                    className="rounded-lg flex flex-col items-center justify-center bg-gradient-to-br from-green/20 to-green/5"
+                    className="rounded-lg overflow-hidden"
                     style={{ aspectRatio: "4/3" }}
                   >
-                    <span className="text-sm text-dark/30">
-                      {related.name}
-                    </span>
+                    <img
+                      src={productImages[related.slug]}
+                      alt={related.name}
+                      className="w-full h-full object-cover"
+                      loading="lazy"
+                    />
                   </div>
                   <h3 className="font-semibold text-dark mt-4">
                     {related.name}

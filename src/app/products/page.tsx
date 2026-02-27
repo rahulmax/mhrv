@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { products } from "@/data/products";
+import { productImages } from "@/data/images";
 import SectionWrapper from "@/components/ui/SectionWrapper";
 import SectionHeading from "@/components/ui/SectionHeading";
 import AnimateOnScroll from "@/components/ui/AnimateOnScroll";
@@ -39,19 +40,24 @@ export default function ProductsPage() {
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {heroProducts.map((product, i) => (
-              <AnimateOnScroll key={product.slug} delay={i * 0.1}>
+              <AnimateOnScroll key={product.slug} delay={i * 0.1} className="h-full">
                 <Link href={`/products/${product.slug}`} className="block h-full">
-                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full corner-markers">
+                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full corner-markers flex flex-col">
                     <div
-                      className="rounded-lg flex flex-col items-center justify-center bg-gradient-to-br from-green/20 to-green/5"
+                      className="rounded-lg overflow-hidden"
                       style={{ aspectRatio: "4/3" }}
                     >
-                      <span className="text-sm text-dark/30">{product.name}</span>
+                      <img
+                        src={productImages[product.slug]}
+                        alt={product.name}
+                        className="w-full h-full object-cover"
+                        loading="lazy"
+                      />
                     </div>
                     <h3 className="font-semibold text-dark mt-4 text-lg">
                       {product.name}
                     </h3>
-                    <p className="text-sm text-muted-dark mt-1">{product.tagline}</p>
+                    <p className="text-sm text-muted-dark mt-1 flex-1">{product.tagline}</p>
                     <div className="flex flex-wrap gap-1.5 mt-3">
                       {product.methods.map((method) => (
                         <span
@@ -87,19 +93,24 @@ export default function ProductsPage() {
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {ecoProducts.map((product, i) => (
-              <AnimateOnScroll key={product.slug} delay={i * 0.1}>
+              <AnimateOnScroll key={product.slug} delay={i * 0.1} className="h-full">
                 <Link href={`/products/${product.slug}`} className="block h-full">
-                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full corner-markers">
+                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full corner-markers flex flex-col">
                     <div
-                      className="rounded-lg flex flex-col items-center justify-center bg-gradient-to-br from-green/20 to-green/5"
+                      className="rounded-lg overflow-hidden"
                       style={{ aspectRatio: "4/3" }}
                     >
-                      <span className="text-sm text-dark/30">{product.name}</span>
+                      <img
+                        src={productImages[product.slug]}
+                        alt={product.name}
+                        className="w-full h-full object-cover"
+                        loading="lazy"
+                      />
                     </div>
                     <h3 className="font-semibold text-dark mt-4 text-lg">
                       {product.name}
                     </h3>
-                    <p className="text-sm text-muted-dark mt-1">{product.tagline}</p>
+                    <p className="text-sm text-muted-dark mt-1 flex-1">{product.tagline}</p>
                     <div className="flex flex-wrap gap-1.5 mt-3">
                       {product.methods.map((method) => (
                         <span
@@ -135,19 +146,24 @@ export default function ProductsPage() {
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {specialtyProducts.map((product, i) => (
-              <AnimateOnScroll key={product.slug} delay={i * 0.1}>
+              <AnimateOnScroll key={product.slug} delay={i * 0.1} className="h-full">
                 <Link href={`/products/${product.slug}`} className="block h-full">
-                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full corner-markers">
+                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full corner-markers flex flex-col">
                     <div
-                      className="rounded-lg flex flex-col items-center justify-center bg-gradient-to-br from-green/20 to-green/5"
+                      className="rounded-lg overflow-hidden"
                       style={{ aspectRatio: "4/3" }}
                     >
-                      <span className="text-sm text-dark/30">{product.name}</span>
+                      <img
+                        src={productImages[product.slug]}
+                        alt={product.name}
+                        className="w-full h-full object-cover"
+                        loading="lazy"
+                      />
                     </div>
                     <h3 className="font-semibold text-dark mt-4 text-lg">
                       {product.name}
                     </h3>
-                    <p className="text-sm text-muted-dark mt-1">{product.tagline}</p>
+                    <p className="text-sm text-muted-dark mt-1 flex-1">{product.tagline}</p>
                     <div className="flex flex-wrap gap-1.5 mt-3">
                       {product.methods.map((method) => (
                         <span

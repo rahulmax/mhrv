@@ -13,6 +13,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import AnimateOnScroll from "@/components/ui/AnimateOnScroll";
 import Card from "@/components/ui/Card";
 import PlaceholderImage from "@/components/ui/PlaceholderImage";
+import { applicationImages } from "@/data/images";
 
 const applications = [
   {
@@ -66,11 +67,12 @@ export default function Applications() {
       />
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
         {applications.map((app, i) => (
-          <AnimateOnScroll key={app.title} delay={i * 0.1}>
-            <Card hover withMarkers className="relative overflow-hidden">
+          <AnimateOnScroll key={app.title} delay={i * 0.1} className="h-full">
+            <Card hover withMarkers className="relative overflow-hidden h-full flex flex-col">
               <PlaceholderImage
                 aspectRatio="16/9"
                 label={app.title}
+                src={applicationImages[app.title]}
               />
               <div className="absolute top-3 right-3 w-10 h-10 bg-green-dark rounded-lg flex items-center justify-center">
                 <app.icon className="w-5 h-5 text-light" />

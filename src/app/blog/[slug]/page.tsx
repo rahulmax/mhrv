@@ -4,6 +4,7 @@ import { getAllPosts, getPostBySlug } from '@/lib/blog';
 import MdxContent from '@/components/MdxContent';
 import PlaceholderImage from '@/components/ui/PlaceholderImage';
 import { ArrowLeft, Calendar, Clock, User } from 'lucide-react';
+import { blogImages } from '@/data/images';
 
 export function generateStaticParams() {
   return getAllPosts().map((post) => ({ slug: post.slug }));
@@ -77,7 +78,7 @@ export default async function BlogPostPage({
 
         {/* Featured image */}
         <div className="mt-8">
-          <PlaceholderImage label={post.title} aspectRatio="16/9" />
+          <PlaceholderImage label={post.title} aspectRatio="16/9" src={blogImages[slug]} />
         </div>
 
         {/* MDX content */}

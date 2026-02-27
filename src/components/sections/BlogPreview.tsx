@@ -37,7 +37,7 @@ export default function BlogPreview() {
       />
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
         {blogPosts.map((post, i) => (
-          <AnimateOnScroll key={post.slug} delay={i * 0.15}>
+          <AnimateOnScroll key={post.slug} delay={i * 0.15} className="h-full">
             <BlogCard {...post} />
           </AnimateOnScroll>
         ))}

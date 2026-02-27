@@ -6,6 +6,7 @@ import SectionHeading from '@/components/ui/SectionHeading';
 import PlaceholderImage from '@/components/ui/PlaceholderImage';
 import Card from '@/components/ui/Card';
 import { Calendar, Clock } from 'lucide-react';
+import { blogImages } from '@/data/images';
 
 export const metadata: Metadata = {
   title: 'Knowledge Base | InstaPhos',
@@ -38,12 +39,13 @@ export default function BlogPage() {
       <SectionWrapper alt>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {posts.map((post) => (
-            <Link key={post.slug} href={`/blog/${post.slug}`} className="group">
-              <Card hover>
+            <Link key={post.slug} href={`/blog/${post.slug}`} className="group h-full">
+              <Card hover className="h-full flex flex-col">
                 <PlaceholderImage
                   label={post.title}
                   aspectRatio="16/9"
                   className="mb-5 -mx-6 -mt-6 rounded-t-lg rounded-b-none"
+                  src={blogImages[post.slug]}
                 />
 
                 <div className="flex items-center gap-3 text-xs text-muted-dark mb-3">
@@ -65,11 +67,11 @@ export default function BlogPage() {
                   {post.title}
                 </h2>
 
-                <p className="text-sm text-muted-dark leading-relaxed mb-4">
+                <p className="text-sm text-muted-dark leading-relaxed mb-4 flex-1">
                   {post.excerpt}
                 </p>
 
-                <span className="text-sm font-semibold text-accent group-hover:text-accent-light transition-colors">
+                <span className="text-sm font-semibold text-accent group-hover:text-accent-light transition-colors mt-auto">
                   Read More &rarr;
                 </span>
               </Card>
