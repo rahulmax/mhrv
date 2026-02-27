@@ -24,11 +24,11 @@ export default function Products() {
               label={heroProduct.name}
             />
             <div className="flex flex-col justify-center">
-              <h3 className="text-3xl font-bold text-white">
+              <h3 className="text-3xl font-bold text-dark">
                 {heroProduct.name}
               </h3>
-              <p className="text-accent mt-2">{heroProduct.tagline}</p>
-              <p className="text-muted mt-4">{heroProduct.description}</p>
+              <p className="text-green-dark mt-2">{heroProduct.tagline}</p>
+              <p className="text-muted-dark mt-4">{heroProduct.description}</p>
               <div className="flex flex-wrap gap-2 mt-4">
                 {heroProduct.methods.map((method) => (
                   <Badge key={method} variant="method">
@@ -41,9 +41,9 @@ export default function Products() {
                   </Badge>
                 ))}
               </div>
-              <p className="text-sm text-muted mt-4">
+              <p className="text-sm text-muted-dark mt-4">
                 Mix Ratio:{" "}
-                <span className="text-white font-medium">
+                <span className="text-dark font-medium">
                   {heroProduct.mixRatio}
                 </span>
               </p>

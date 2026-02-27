@@ -30,7 +30,7 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0A0A0A] border-t-4 border-accent">
+    <footer className="bg-dark border-t-2 border-accent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
         {/* Top section — logo + tagline */}
         <div className="mb-12 lg:mb-16">
@@ -49,7 +49,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
           {/* Quick Links */}
           <div>
-            <h3 className="text-sm font-bold uppercase tracking-widest text-accent mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-green mb-4">
               Quick Links
             </h3>
             <ul className="space-y-3">
@@ -57,7 +57,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="text-sm text-muted hover:text-white transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md"
+                    className="text-sm text-muted hover:text-light transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md"
                   >
                     {link.label}
                   </a>
@@ -68,7 +68,7 @@ export default function Footer() {
 
           {/* Products */}
           <div>
-            <h3 className="text-sm font-bold uppercase tracking-widest text-accent mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-green mb-4">
               Products
             </h3>
             <ul className="space-y-3">
@@ -76,7 +76,7 @@ export default function Footer() {
                 <li key={p.slug}>
                   <a
                     href={`#products`}
-                    className="text-sm text-muted hover:text-white transition"
+                    className="text-sm text-muted hover:text-light transition"
                   >
                     {p.name}
                   </a>
@@ -95,13 +95,13 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-sm font-bold uppercase tracking-widest text-accent mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-green mb-4">
               Contact
             </h3>
             <ul className="space-y-3">
               <li className="flex items-start gap-2">
                 <MapPin size={16} className="text-muted mt-0.5 flex-shrink-0" />
-                <span className="text-sm text-muted-dark">
+                <span className="text-sm text-muted">
                   {company.address.full}
                 </span>
               </li>
@@ -109,7 +109,7 @@ export default function Footer() {
                 <Phone size={16} className="text-muted flex-shrink-0" />
                 <a
                   href={`tel:${company.phone.replace(/\s/g, "")}`}
-                  className="text-sm text-muted hover:text-white transition"
+                  className="text-sm text-muted hover:text-light transition"
                 >
                   {company.phone}
                 </a>
@@ -118,7 +118,7 @@ export default function Footer() {
                 <Phone size={16} className="text-muted flex-shrink-0" />
                 <a
                   href={`tel:+91${company.mobile}`}
-                  className="text-sm text-muted hover:text-white transition"
+                  className="text-sm text-muted hover:text-light transition"
                 >
                   +91 {company.mobile}
                 </a>
@@ -127,7 +127,7 @@ export default function Footer() {
                 <Mail size={16} className="text-muted flex-shrink-0" />
                 <a
                   href={`mailto:${company.email}`}
-                  className="text-sm text-muted hover:text-white transition"
+                  className="text-sm text-muted hover:text-light transition"
                 >
                   {company.email}
                 </a>
@@ -137,7 +137,7 @@ export default function Footer() {
 
           {/* Connect */}
           <div>
-            <h3 className="text-sm font-bold uppercase tracking-widest text-accent mb-4">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-green mb-4">
               Connect
             </h3>
             <div className="flex items-center gap-3">
@@ -146,25 +146,25 @@ export default function Footer() {
                   key={social.label}
                   href={social.href}
                   aria-label={social.label}
-                  className="w-10 h-10 rounded-lg bg-[#1A1A1A] border border-[#2A2A2A] flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]"
+                  className="w-10 h-10 rounded-lg bg-dark-card border border-dark-border flex items-center justify-center text-muted hover:text-green hover:border-green/50 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark"
                 >
                   <social.icon size={18} />
                 </a>
               ))}
             </div>
-            <p className="mt-6 text-sm text-muted-dark">
+            <p className="mt-6 text-sm text-muted">
               Follow us for the latest updates on metal pretreatment technology.
             </p>
           </div>
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-16 pt-8 border-t border-[#2A2A2A] flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-muted-dark">
+        <div className="mt-16 pt-8 border-t border-dark-border flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-sm text-muted">
             Manufactured by{" "}
-            <span className="text-muted">{company.manufacturer}</span>
+            <span className="text-light/70">{company.manufacturer}</span>
           </p>
-          <p className="text-sm text-muted-dark">
+          <p className="text-sm text-muted">
             &copy; 2026 {company.brand}. All rights reserved.
           </p>
         </div>

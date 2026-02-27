@@ -1,44 +1,23 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Colors — Industrial Steel Palette */
-  --color-dark: #111111;
-  --color-dark-card: #1A1A1A;
-  --color-dark-border: #2A2A2A;
-  --color-light: #F5F5F0;
-  --color-accent: #D4A017;
-  --color-accent-light: #F5A623;
-  --color-muted: #888888;
-  --color-muted-dark: #555555;
+  /* Colors — FERRO Industrial Sage Palette */
+  --color-dark: #0C120B;
+  --color-dark-card: #151C14;
+  --color-dark-border: #2A3228;
+  --color-sage: #D5D9D2;
+  --color-sage-light: #E8EBE5;
+  --color-light: #F2F2F0;
+  --color-accent: #C82B08;
+  --color-accent-light: #E03210;
+  --color-green: #91A898;
+  --color-green-dark: #4F5D52;
+  --color-beige: #C6C6AF;
+  --color-muted: #6B7370;
+  --color-muted-dark: #4A504E;
 
   /* Typography */
   --font-sans: var(--font-plus-jakarta-sans);
-}
-
-/* Custom gradient utility */
-@utility gradient-accent {
-  background: linear-gradient(135deg, #D4A017, #F5A623);
-}
-
-@utility gradient-text {
-  background: linear-gradient(135deg, #F5A623, #D4A017);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-/* Grain texture overlay for dark sections */
-.bg-grain {
-  position: relative;
-}
-.bg-grain::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  opacity: 0.04;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-  pointer-events: none;
-  z-index: 0;
 }
 
 /* Base styles */
@@ -47,8 +26,8 @@ html {
 }
 
 body {
-  background-color: var(--color-dark);
-  color: var(--color-light);
+  background-color: var(--color-light);
+  color: var(--color-dark);
   font-family: var(--font-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -57,7 +36,28 @@ body {
 /* Selection styling */
 ::selection {
   background-color: var(--color-accent);
-  color: #111111;
+  color: white;
+}
+
+/* Orange corner markers for cards */
+.corner-markers {
+  position: relative;
+}
+.corner-markers::before,
+.corner-markers::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-accent);
+}
+.corner-markers::before {
+  top: -1px;
+  right: -1px;
+}
+.corner-markers::after {
+  bottom: -1px;
+  left: -1px;
 }
 
 /* Prose styles for blog content */
@@ -133,11 +133,11 @@ body {
 }
 
 .prose li::marker {
-  color: var(--color-accent);
+  color: var(--color-green-dark);
 }
 
 .prose blockquote {
-  border-left: 4px solid var(--color-accent);
+  border-left: 4px solid var(--color-green);
   padding-left: 1em;
   margin-left: 0;
   margin-top: 1.25em;
@@ -154,7 +154,7 @@ body {
 }
 
 .prose code {
-  background-color: #f1f5f9;
+  background-color: #e8ebe5;
   padding: 0.125em 0.375em;
   border-radius: 0.25em;
   font-size: 0.875em;

@@ -53,7 +53,7 @@ export default async function BlogPostPage({
         </Link>
 
         {/* Title */}
-        <h1 className="text-3xl sm:text-4xl font-bold text-[#111111] leading-tight">
+        <h1 className="text-3xl sm:text-4xl font-bold text-dark leading-tight">
           {post.title}
         </h1>
 
@@ -86,12 +86,12 @@ export default async function BlogPostPage({
         </article>
 
         {/* Divider */}
-        <hr className="border-t border-[#111111]/10 mt-16 mb-12" />
+        <hr className="border-t border-dark/10 mt-16 mb-12" />
 
         {/* Related articles */}
         {relatedPosts.length > 0 && (
           <div>
-            <h2 className="text-2xl font-bold text-[#111111] mb-6">
+            <h2 className="text-2xl font-bold text-dark mb-6">
               Related Articles
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -99,7 +99,7 @@ export default async function BlogPostPage({
                 <Link
                   key={related.slug}
                   href={`/blog/${related.slug}`}
-                  className="group block rounded-lg border border-[#111111]/10 p-5 hover:border-accent/30 hover:bg-accent/5 transition-all duration-300"
+                  className="group block rounded-lg border border-dark/10 p-5 hover:border-dark/30 hover:bg-green/5 transition-all duration-300"
                 >
                   <div className="flex items-center gap-3 text-xs text-muted-dark mb-2">
                     <span className="inline-flex items-center gap-1">
@@ -115,7 +115,7 @@ export default async function BlogPostPage({
                       {related.readingTime}
                     </span>
                   </div>
-                  <h3 className="text-base font-semibold text-[#111111] group-hover:text-accent transition-colors leading-snug">
+                  <h3 className="text-base font-semibold text-dark group-hover:text-accent transition-colors leading-snug">
                     {related.title}
                   </h3>
                   <p className="mt-2 text-sm text-muted-dark leading-relaxed line-clamp-2">

@@ -2,30 +2,30 @@ interface CardProps {
   children: React.ReactNode;
   className?: string;
   hover?: boolean;
-  light?: boolean;
-  accentBorder?: boolean;
+  dark?: boolean;
+  withMarkers?: boolean;
 }
 
 export default function Card({
   children,
   className = "",
   hover = true,
-  light = false,
-  accentBorder = false,
+  dark = false,
+  withMarkers = false,
 }: CardProps) {
-  const base = light
-    ? "bg-white border-gray-200"
-    : "bg-[#1A1A1A] border-[#2A2A2A]";
+  const base = dark
+    ? "bg-dark-card border-dark-border"
+    : "bg-white border-dark/10";
 
   const hoverStyles = hover
-    ? "hover:border-accent/50 transition-colors duration-300"
+    ? "hover:border-dark/30 transition-colors duration-300"
     : "";
 
-  const accentLeft = accentBorder ? "border-l-4 border-l-accent" : "";
+  const markers = withMarkers ? "corner-markers" : "";
 
   return (
     <div
-      className={`border rounded-lg p-6 ${base} ${hoverStyles} ${accentLeft} ${className}`}
+      className={`border rounded-lg p-6 ${base} ${hoverStyles} ${markers} ${className}`}
     >
       {children}
     </div>

@@ -69,10 +69,10 @@ export default async function ProductDetailPage({
           {/* Left: Product image */}
           <AnimateOnScroll>
             <div
-              className="bg-gradient-to-br from-accent/10 to-accent/5 rounded-lg flex flex-col items-center justify-center"
+              className="bg-gradient-to-br from-green/20 to-green/5 rounded-lg flex flex-col items-center justify-center"
               style={{ aspectRatio: "4/3" }}
             >
-              <span className="text-sm text-muted-dark">{product.name}</span>
+              <span className="text-sm text-dark/30">{product.name}</span>
             </div>
           </AnimateOnScroll>
 
@@ -80,7 +80,7 @@ export default async function ProductDetailPage({
           <AnimateOnScroll delay={0.15}>
             <div>
               {/* Category badge */}
-              <span className="text-xs uppercase tracking-[0.2em] text-accent font-bold">
+              <span className="text-xs uppercase tracking-[0.2em] text-green-dark font-bold">
                 {product.category === "3-in-1"
                   ? "3-in-1 Solution"
                   : product.category === "eco"
@@ -89,7 +89,7 @@ export default async function ProductDetailPage({
               </span>
 
               {/* Product name */}
-              <h1 className="text-3xl sm:text-4xl font-bold text-[#111111] mt-2">
+              <h1 className="text-3xl sm:text-4xl font-bold text-dark mt-2">
                 {product.name}
               </h1>
 
@@ -106,7 +106,7 @@ export default async function ProductDetailPage({
                 {product.methods.map((method) => (
                   <span
                     key={method}
-                    className="text-xs px-3 py-1.5 rounded font-semibold uppercase tracking-wide border border-accent/40 text-accent bg-accent/10"
+                    className="text-xs px-3 py-1.5 rounded font-semibold uppercase tracking-wide border border-green/50 text-green-dark bg-green/10"
                   >
                     {method}
                   </span>
@@ -118,7 +118,7 @@ export default async function ProductDetailPage({
                 {product.metals.map((metal) => (
                   <span
                     key={metal}
-                    className="text-xs px-3 py-1.5 rounded font-semibold uppercase tracking-wide bg-gray-100 text-muted-dark border border-gray-200"
+                    className="text-xs px-3 py-1.5 rounded font-semibold uppercase tracking-wide bg-dark/5 text-muted-dark"
                   >
                     {metal}
                   </span>
@@ -127,7 +127,7 @@ export default async function ProductDetailPage({
 
               {/* Mix ratio */}
               <p className="mt-4 text-sm text-muted-dark">
-                <span className="font-medium text-[#111111]">Mix Ratio:</span>{" "}
+                <span className="font-medium text-dark">Mix Ratio:</span>{" "}
                 {product.mixRatio}
               </p>
 
@@ -150,12 +150,12 @@ export default async function ProductDetailPage({
       {/* Treatment Schedule section */}
       <section className="max-w-3xl mx-auto mt-8 lg:mt-16 px-4">
         <AnimateOnScroll>
-          <div className="bg-white border border-gray-200 rounded-lg p-8">
-            <h2 className="text-2xl font-bold text-[#111111] mb-8">How to Use</h2>
+          <div className="bg-white border border-dark/10 rounded-lg p-8">
+            <h2 className="text-2xl font-bold text-dark mb-8">How to Use</h2>
             <ol className="space-y-4">
               {product.treatmentSchedule.map((step, index) => (
                 <li key={index} className="flex items-start gap-4">
-                  <span className="flex-shrink-0 w-8 h-8 rounded-lg bg-accent text-[#111111] text-sm font-bold flex items-center justify-center">
+                  <span className="flex-shrink-0 w-8 h-8 rounded-lg bg-accent text-white text-sm font-bold flex items-center justify-center">
                     {index + 1}
                   </span>
                   <p className="text-muted-dark leading-relaxed pt-1">
@@ -171,7 +171,7 @@ export default async function ProductDetailPage({
       {/* Related Products section */}
       <section className="max-w-6xl mx-auto mt-16 lg:mt-24 px-4 pb-20">
         <AnimateOnScroll>
-          <h2 className="text-2xl font-bold text-[#111111] mb-8">Other Products</h2>
+          <h2 className="text-2xl font-bold text-dark mb-8">Other Products</h2>
         </AnimateOnScroll>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {relatedProducts.map((related, i) => (
@@ -180,16 +180,16 @@ export default async function ProductDetailPage({
                 href={`/products/${related.slug}`}
                 className="block h-full"
               >
-                <div className="bg-white border border-gray-200 rounded-lg p-6 hover:border-accent/30 transition-all duration-300 h-full">
+                <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full">
                   <div
-                    className="rounded-lg flex flex-col items-center justify-center bg-gradient-to-br from-accent/10 to-accent/5"
+                    className="rounded-lg flex flex-col items-center justify-center bg-gradient-to-br from-green/20 to-green/5"
                     style={{ aspectRatio: "4/3" }}
                   >
-                    <span className="text-sm text-muted-dark">
+                    <span className="text-sm text-dark/30">
                       {related.name}
                     </span>
                   </div>
-                  <h3 className="font-semibold text-[#111111] mt-4">
+                  <h3 className="font-semibold text-dark mt-4">
                     {related.name}
                   </h3>
                   <p className="text-sm text-muted-dark mt-1">

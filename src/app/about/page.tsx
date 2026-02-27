@@ -21,28 +21,28 @@ const stats = [
 export default function AboutPage() {
   return (
     <main id="main-content">
-      {/* Dark hero banner */}
-      <section className="bg-dark bg-grain pt-32 pb-24">
+      {/* Sage hero banner */}
+      <section className="bg-sage pt-32 pb-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-[1]">
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-dark">
             About MHRV Enterprises
           </h1>
-          <p className="mt-4 text-lg text-muted max-w-2xl mx-auto">
+          <p className="mt-4 text-lg text-muted-dark max-w-2xl mx-auto">
             Pioneering Metal Pretreatment from Kerala Since 2010
           </p>
         </div>
       </section>
 
-      {/* Company story — light section */}
-      <SectionWrapper dark={false}>
+      {/* Company story — alt light section */}
+      <SectionWrapper alt>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left: Image */}
           <AnimateOnScroll>
             <div
-              className="bg-gradient-to-br from-accent/10 to-accent/5 rounded-lg flex flex-col items-center justify-center"
+              className="bg-gradient-to-br from-green/20 to-green/5 rounded-lg flex flex-col items-center justify-center"
               style={{ aspectRatio: "4/3" }}
             >
-              <span className="text-sm text-muted-dark">
+              <span className="text-sm text-dark/30">
                 MHRV Enterprises Facility
               </span>
             </div>
@@ -51,7 +51,7 @@ export default function AboutPage() {
           {/* Right: Story */}
           <AnimateOnScroll delay={0.15}>
             <div>
-              <h2 className="text-3xl font-bold text-[#111111]">Our Story</h2>
+              <h2 className="text-3xl font-bold text-dark">Our Story</h2>
               <div className="mt-6 space-y-4 text-muted-dark leading-relaxed">
                 <p>
                   MHRV Enterprises was founded with a singular vision: to make
@@ -90,12 +90,12 @@ export default function AboutPage() {
         <SectionHeading title="Mission & Vision" dark />
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <AnimateOnScroll>
-            <Card hover>
+            <Card hover dark>
               <div className="flex flex-col items-start gap-4">
-                <div className="w-12 h-12 rounded-lg bg-accent flex items-center justify-center">
-                  <Target size={24} className="text-[#111111]" />
+                <div className="w-12 h-12 rounded-lg bg-green-dark flex items-center justify-center">
+                  <Target size={24} className="text-light" />
                 </div>
-                <h3 className="text-xl font-bold text-white">Our Mission</h3>
+                <h3 className="text-xl font-bold text-light">Our Mission</h3>
                 <p className="text-muted leading-relaxed">
                   To make professional-grade metal phosphating accessible,
                   affordable, and environmentally responsible for every
@@ -105,12 +105,12 @@ export default function AboutPage() {
             </Card>
           </AnimateOnScroll>
           <AnimateOnScroll delay={0.15}>
-            <Card hover>
+            <Card hover dark>
               <div className="flex flex-col items-start gap-4">
-                <div className="w-12 h-12 rounded-lg bg-accent flex items-center justify-center">
-                  <Eye size={24} className="text-[#111111]" />
+                <div className="w-12 h-12 rounded-lg bg-green-dark flex items-center justify-center">
+                  <Eye size={24} className="text-light" />
                 </div>
-                <h3 className="text-xl font-bold text-white">Our Vision</h3>
+                <h3 className="text-xl font-bold text-light">Our Vision</h3>
                 <p className="text-muted leading-relaxed">
                   To become India&apos;s most trusted name in innovative surface
                   treatment chemistry, replacing outdated processes with cleaner,
@@ -122,14 +122,14 @@ export default function AboutPage() {
         </div>
       </SectionWrapper>
 
-      {/* Key Numbers — light section */}
-      <SectionWrapper dark={false}>
-        <SectionHeading title="InstaPhos in Numbers" dark={false} />
+      {/* Key Numbers — sage section */}
+      <SectionWrapper>
+        <SectionHeading title="InstaPhos in Numbers" />
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
           {stats.map((stat, i) => (
             <AnimateOnScroll key={stat.label} delay={i * 0.1}>
               <div className="text-center">
-                <span className="text-4xl sm:text-5xl lg:text-6xl font-bold gradient-text">
+                <span className="text-4xl sm:text-5xl lg:text-6xl font-bold text-accent">
                   {stat.value}
                 </span>
                 <p className="mt-2 text-sm sm:text-base text-muted-dark font-medium">
@@ -144,7 +144,7 @@ export default function AboutPage() {
       {/* CTA section — dark */}
       <SectionWrapper dark>
         <div className="text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold text-white">
+          <h2 className="text-3xl sm:text-4xl font-bold text-light">
             Partner with Us
           </h2>
           <p className="mt-4 text-lg text-muted max-w-xl mx-auto">

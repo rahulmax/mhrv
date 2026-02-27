@@ -14,17 +14,17 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 
 export default function Certifications() {
   return (
-    <SectionWrapper>
-      <SectionHeading label="Quality" title="Certified & Trusted" />
+    <SectionWrapper dark>
+      <SectionHeading label="Quality" title="Certified & Trusted" dark />
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
         {company.certifications.map((cert, i) => {
           const Icon = iconMap[cert.icon];
           return (
             <AnimateOnScroll key={cert.name} delay={i * 0.15}>
-              <Card hover className="text-center">
-                {Icon && <Icon className="w-12 h-12 text-accent mx-auto" />}
-                <h3 className="font-semibold text-white mt-4">{cert.name}</h3>
-                <p className="text-sm text-muted mt-2">{cert.description}</p>
+              <Card hover dark>
+                {Icon && <Icon className="w-12 h-12 text-green mx-auto" />}
+                <h3 className="font-semibold text-light mt-4 text-center">{cert.name}</h3>
+                <p className="text-sm text-muted mt-2 text-center">{cert.description}</p>
               </Card>
             </AnimateOnScroll>
           );

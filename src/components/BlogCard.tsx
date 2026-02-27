@@ -17,13 +17,13 @@ export default function BlogCard({ title, excerpt, slug, date }: BlogCardProps) 
 
   return (
     <Link href={`/blog/${slug}`} className="group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-lg">
-      <div className="bg-white border border-gray-200 rounded-lg overflow-hidden">
+      <div className="bg-white border border-dark/10 rounded-lg overflow-hidden">
         <PlaceholderImage aspectRatio="16/9" label={title} />
         <div className="p-6">
           <span className="text-sm text-muted-dark">
             {formattedDate} &middot; 5 min read
           </span>
-          <h3 className="font-semibold text-lg text-[#111111] mt-2 group-hover:text-accent transition">
+          <h3 className="font-semibold text-lg text-dark mt-2 group-hover:text-accent transition">
             {title}
           </h3>
           <p className="text-sm text-muted-dark mt-2 line-clamp-2">

@@ -44,7 +44,7 @@ export default function Navbar() {
         aria-label="Main navigation"
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           scrolled
-            ? "bg-[#111111]/95 backdrop-blur-sm border-b border-[#2A2A2A]"
+            ? "bg-sage/95 backdrop-blur-sm border-b border-dark/10"
             : "bg-transparent"
         }`}
       >
@@ -53,7 +53,7 @@ export default function Navbar() {
             {/* Logo */}
             <Link href="/" className="flex-shrink-0">
               <span className="text-xl font-black tracking-tight">
-                <span className="text-white">INSTA</span>
+                <span className="text-dark">INSTA</span>
                 <span className="text-accent">PHOS</span>
               </span>
             </Link>
@@ -64,20 +64,20 @@ export default function Navbar() {
                 <a
                   key={link.href}
                   href={link.href}
-                  className="text-sm font-medium text-muted hover:text-white transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md focus-visible:ring-offset-2 focus-visible:ring-offset-dark"
+                  className="text-sm font-medium text-muted-dark hover:text-dark transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md focus-visible:ring-offset-2 focus-visible:ring-offset-light"
                 >
                   {link.label}
                 </a>
               ))}
             </div>
 
-            {/* Right side — WhatsApp CTA + mobile toggle */}
+            {/* Right side — CTA + mobile toggle */}
             <div className="flex items-center gap-4">
               <a
                 href="https://wa.me/919446262229"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hidden lg:inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-bold text-[#111111] transition hover:bg-accent-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark"
+                className="hidden lg:inline-flex items-center gap-2 rounded-lg border border-dark text-dark px-5 py-2.5 text-sm font-medium transition hover:bg-dark hover:text-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-light"
               >
                 <Phone size={16} />
                 WhatsApp Us
@@ -86,7 +86,7 @@ export default function Navbar() {
               {/* Hamburger — mobile */}
               <button
                 onClick={() => setMobileOpen(true)}
-                className="lg:hidden p-2 text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md"
+                className="lg:hidden p-2 text-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md"
                 aria-label="Open navigation menu"
               >
                 <Menu size={24} />
@@ -104,17 +104,17 @@ export default function Navbar() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-[60] bg-[#111111] flex flex-col"
+            className="fixed inset-0 z-[60] bg-sage flex flex-col"
           >
             {/* Header with close button */}
             <div className="flex items-center justify-between px-4 sm:px-6 h-16">
               <span className="text-xl font-black tracking-tight">
-                <span className="text-white">INSTA</span>
+                <span className="text-dark">INSTA</span>
                 <span className="text-accent">PHOS</span>
               </span>
               <button
                 onClick={() => setMobileOpen(false)}
-                className="p-2 text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md"
+                className="p-2 text-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-md"
                 aria-label="Close navigation menu"
               >
                 <X size={24} />
@@ -137,7 +137,7 @@ export default function Navbar() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3, delay: 0.15 + i * 0.05 }}
-                  className="text-2xl font-semibold text-muted hover:text-white transition"
+                  className="text-2xl font-semibold text-muted-dark hover:text-dark transition"
                 >
                   {link.label}
                 </motion.a>
@@ -153,7 +153,7 @@ export default function Navbar() {
                   duration: 0.3,
                   delay: 0.15 + navLinks.length * 0.05,
                 }}
-                className="inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-base font-bold text-[#111111] transition hover:bg-accent-light mt-4"
+                className="inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-base font-bold text-white transition hover:bg-accent-light mt-4"
               >
                 <Phone size={18} />
                 WhatsApp Us

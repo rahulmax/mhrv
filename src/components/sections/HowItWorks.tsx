@@ -29,23 +29,22 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <SectionWrapper dark={false} id="how-it-works">
+    <SectionWrapper alt id="how-it-works">
       <SectionHeading
         label="Simple Process"
         title="Three Steps to Perfect Adhesion"
-        dark={false}
       />
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
         {steps.map((step, i) => (
           <AnimateOnScroll key={step.number} delay={i * 0.15}>
-            <div className="bg-white border border-gray-200 rounded-lg p-8 text-center">
-              <div className="text-5xl font-extrabold gradient-text">
+            <div className="bg-white border border-dark/10 rounded-lg p-8 text-center">
+              <div className="text-5xl font-extrabold text-accent">
                 {step.number}
               </div>
-              <div className="w-16 h-16 rounded-lg bg-accent/10 mx-auto mt-6 flex items-center justify-center">
-                <step.icon className="w-7 h-7 text-accent" />
+              <div className="w-16 h-16 rounded-lg bg-green/20 mx-auto mt-6 flex items-center justify-center">
+                <step.icon className="w-7 h-7 text-green-dark" />
               </div>
-              <h3 className="font-semibold text-lg text-[#111111] mt-4">
+              <h3 className="font-semibold text-lg text-dark mt-4">
                 {step.title}
               </h3>
               <p className="text-sm text-muted-dark mt-2">

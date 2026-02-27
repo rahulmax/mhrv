@@ -20,9 +20,9 @@ type ButtonProps = ButtonBaseProps &
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    "bg-accent text-[#111111] font-bold hover:bg-accent-light",
+    "bg-accent text-white font-semibold hover:bg-accent-light",
   secondary:
-    "border-2 border-accent text-accent bg-transparent hover:bg-accent hover:text-[#111111]",
+    "border border-dark text-dark bg-transparent hover:bg-dark hover:text-light",
   ghost: "text-accent hover:text-accent-light underline-offset-4 hover:underline",
 };
 
@@ -42,7 +42,7 @@ export default function Button({
   ...rest
 }: ButtonProps) {
   const baseClasses =
-    "rounded-lg font-semibold transition-colors duration-200 inline-flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark";
+    "rounded-lg font-semibold transition-colors duration-200 inline-flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-light";
   const classes = `${baseClasses} ${variantStyles[variant]} ${sizeStyles[size]} ${className}`;
 
   if (href) {

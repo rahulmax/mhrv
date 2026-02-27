@@ -30,11 +30,10 @@ const blogPosts = [
 
 export default function BlogPreview() {
   return (
-    <SectionWrapper dark={false} id="blog">
+    <SectionWrapper alt id="blog">
       <SectionHeading
         label="Knowledge Base"
         title="Learn About Phosphating"
-        dark={false}
       />
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
         {blogPosts.map((post, i) => (

@@ -67,16 +67,16 @@ export default function Applications() {
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
         {applications.map((app, i) => (
           <AnimateOnScroll key={app.title} delay={i * 0.1}>
-            <Card hover className="relative overflow-hidden">
+            <Card hover withMarkers className="relative overflow-hidden">
               <PlaceholderImage
                 aspectRatio="16/9"
                 label={app.title}
               />
-              <div className="absolute top-3 right-3 w-10 h-10 bg-accent rounded-lg flex items-center justify-center">
-                <app.icon className="w-5 h-5 text-[#111111]" />
+              <div className="absolute top-3 right-3 w-10 h-10 bg-green-dark rounded-lg flex items-center justify-center">
+                <app.icon className="w-5 h-5 text-light" />
               </div>
-              <h3 className="font-semibold text-white mt-4">{app.title}</h3>
-              <p className="text-sm text-muted mt-1">{app.description}</p>
+              <h3 className="font-semibold text-dark mt-4">{app.title}</h3>
+              <p className="text-sm text-muted-dark mt-1">{app.description}</p>
             </Card>
           </AnimateOnScroll>
         ))}

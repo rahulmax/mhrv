@@ -17,11 +17,11 @@ export default function PlaceholderImage({
     <div
       role="img"
       aria-label={`Placeholder image for ${label}`}
-      className={`bg-gradient-to-br from-accent/20 to-accent/5 rounded-lg flex flex-col items-center justify-center ${className}`}
+      className={`bg-gradient-to-br from-green/20 to-green/5 rounded-lg flex flex-col items-center justify-center ${className}`}
       style={{ aspectRatio }}
     >
-      {icon || <Camera size={32} className="text-white/40" />}
-      <span className="text-sm text-white/40 mt-2">{label}</span>
+      {icon || <Camera size={32} className="text-dark/30" />}
+      <span className="text-sm text-dark/30 mt-2">{label}</span>
     </div>
   );
 }

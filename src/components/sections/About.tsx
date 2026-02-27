@@ -6,11 +6,10 @@ import Button from "@/components/ui/Button";
 
 export default function About() {
   return (
-    <SectionWrapper dark={false} id="about">
+    <SectionWrapper id="about">
       <SectionHeading
         label="About Us"
         title="Pioneering Metal Pretreatment from Kerala"
-        dark={false}
       />
       <div className="grid lg:grid-cols-2 gap-12 items-center mt-12">
         <AnimateOnScroll>

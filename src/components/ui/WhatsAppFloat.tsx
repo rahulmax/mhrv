@@ -16,7 +16,7 @@ export default function WhatsAppFloat() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: 10 }}
             transition={{ duration: 0.2 }}
-            className="bg-white text-[#111111] text-sm font-medium px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap"
+            className="bg-white text-dark text-sm font-medium px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap"
           >
             Chat with us
           </motion.span>
@@ -38,7 +38,7 @@ export default function WhatsAppFloat() {
           damping: 20,
           delay: 1,
         }}
-        className="w-14 h-14 rounded-xl bg-[#25D366] flex items-center justify-center shadow-lg shadow-[#25D366]/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark"
+        className="w-14 h-14 rounded-xl bg-[#25D366] flex items-center justify-center shadow-lg shadow-[#25D366]/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-light"
       >
         <MessageCircle size={24} className="text-white" />
       </motion.a>

@@ -19,15 +19,15 @@ export default function BlogPage() {
   return (
     <main id="main-content">
       {/* Hero banner */}
-      <section className="bg-dark bg-grain pt-32 pb-16 lg:pt-40 lg:pb-20">
+      <section className="bg-sage pt-32 pb-16 lg:pt-40 lg:pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-[1]">
-          <span className="inline-block text-xs font-bold uppercase tracking-[0.2em] text-accent bg-accent/10 border border-accent/30 rounded-sm px-4 py-1.5 mb-4">
+          <span className="inline-block text-xs font-bold uppercase tracking-[0.2em] text-green-dark bg-green/20 rounded-full px-4 py-1.5 mb-4">
             Resources
           </span>
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-dark">
             Knowledge Base
           </h1>
-          <p className="mt-4 text-lg text-muted max-w-2xl mx-auto">
+          <p className="mt-4 text-lg text-muted-dark max-w-2xl mx-auto">
             Phosphating guides, tutorials, and industry insights to help you
             achieve better powder coating results.
           </p>
@@ -35,11 +35,11 @@ export default function BlogPage() {
       </section>
 
       {/* Blog grid */}
-      <SectionWrapper dark={false}>
+      <SectionWrapper alt>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {posts.map((post) => (
             <Link key={post.slug} href={`/blog/${post.slug}`} className="group">
-              <Card light hover>
+              <Card hover>
                 <PlaceholderImage
                   label={post.title}
                   aspectRatio="16/9"
@@ -61,7 +61,7 @@ export default function BlogPage() {
                   </span>
                 </div>
 
-                <h2 className="text-lg font-semibold text-[#111111] group-hover:text-accent transition-colors leading-snug mb-2">
+                <h2 className="text-lg font-semibold text-dark group-hover:text-accent transition-colors leading-snug mb-2">
                   {post.title}
                 </h2>
 
