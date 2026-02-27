@@ -3,7 +3,6 @@ interface CardProps {
   className?: string;
   hover?: boolean;
   dark?: boolean;
-  withMarkers?: boolean;
 }
 
 export default function Card({
@@ -11,7 +10,6 @@ export default function Card({
   className = "",
   hover = true,
   dark = false,
-  withMarkers = false,
 }: CardProps) {
   const base = dark
     ? "bg-dark-card border-dark-border"
@@ -21,11 +19,9 @@ export default function Card({
     ? "hover:border-dark/30 transition-colors duration-300"
     : "";
 
-  const markers = withMarkers ? "corner-markers" : "";
-
   return (
     <div
-      className={`border rounded-lg p-6 ${base} ${hoverStyles} ${markers} ${className}`}
+      className={`border rounded-lg p-6 ${base} ${hoverStyles} ${className}`}
     >
       {children}
     </div>

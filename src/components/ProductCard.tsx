@@ -12,7 +12,7 @@ interface ProductCardProps {
 export default function ProductCard({ product }: ProductCardProps) {
   return (
     <Link href={`/products/${product.slug}`} className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:rounded-lg block h-full">
-      <Card hover withMarkers className="h-full flex flex-col">
+      <Card hover className="h-full flex flex-col">
         <PlaceholderImage aspectRatio="4/3" label={product.name} src={productImages[product.slug]} />
         <h3 className="font-semibold text-dark mt-4">{product.name}</h3>
         <p className="text-sm text-muted-dark mt-1 flex-1">{product.tagline}</p>

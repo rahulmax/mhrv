@@ -39,26 +39,6 @@ body {
   color: white;
 }
 
-/* Orange corner markers for cards */
-.corner-markers {
-  position: relative;
-}
-.corner-markers::before,
-.corner-markers::after {
-  content: '';
-  position: absolute;
-  width: 8px;
-  height: 8px;
-  background-color: var(--color-accent);
-}
-.corner-markers::before {
-  top: -1px;
-  right: -1px;
-}
-.corner-markers::after {
-  bottom: -1px;
-  left: -1px;
-}
 
 /* Prose styles for blog content */
 .prose {

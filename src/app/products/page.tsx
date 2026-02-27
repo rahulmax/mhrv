@@ -42,7 +42,7 @@ export default function ProductsPage() {
             {heroProducts.map((product, i) => (
               <AnimateOnScroll key={product.slug} delay={i * 0.1} className="h-full">
                 <Link href={`/products/${product.slug}`} className="block h-full">
-                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full corner-markers flex flex-col">
+                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full flex flex-col">
                     <div
                       className="rounded-lg overflow-hidden"
                       style={{ aspectRatio: "4/3" }}
@@ -95,7 +95,7 @@ export default function ProductsPage() {
             {ecoProducts.map((product, i) => (
               <AnimateOnScroll key={product.slug} delay={i * 0.1} className="h-full">
                 <Link href={`/products/${product.slug}`} className="block h-full">
-                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full corner-markers flex flex-col">
+                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full flex flex-col">
                     <div
                       className="rounded-lg overflow-hidden"
                       style={{ aspectRatio: "4/3" }}
@@ -148,7 +148,7 @@ export default function ProductsPage() {
             {specialtyProducts.map((product, i) => (
               <AnimateOnScroll key={product.slug} delay={i * 0.1} className="h-full">
                 <Link href={`/products/${product.slug}`} className="block h-full">
-                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full corner-markers flex flex-col">
+                  <div className="bg-white border border-dark/10 rounded-lg p-6 hover:border-dark/30 transition-all duration-300 h-full flex flex-col">
                     <div
                       className="rounded-lg overflow-hidden"
                       style={{ aspectRatio: "4/3" }}

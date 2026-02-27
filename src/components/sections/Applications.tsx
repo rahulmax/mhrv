@@ -68,7 +68,7 @@ export default function Applications() {
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
         {applications.map((app, i) => (
           <AnimateOnScroll key={app.title} delay={i * 0.1} className="h-full">
-            <Card hover withMarkers className="relative overflow-hidden h-full flex flex-col">
+            <Card hover className="relative overflow-hidden h-full flex flex-col">
               <PlaceholderImage
                 aspectRatio="16/9"
                 label={app.title}
